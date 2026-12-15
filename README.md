@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/1a7ca5ee-4b97-41b3-bf7e-cec6b
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+Open the local URL printed by Vite (by default, `http://localhost:5173`).
