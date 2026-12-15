@@ -2,6 +2,7 @@ import * as React from 'react';
 import { useEffect, useState } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { ArrowLeft } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { PROFILE, type PortfolioPage, type ProjectItem } from './data/portfolioData';
 import { COPY_BY_LANG } from './data/translations';
 import { Navbar } from './components/Navbar';
@@ -241,6 +242,7 @@ export default function App() {
           project={selectedProject}
           onClose={() => setSelectedProject(null)}
         />
+        <Analytics />
       </div>
     </MotionConfig>
   );
